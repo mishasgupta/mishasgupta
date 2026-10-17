@@ -8,7 +8,7 @@ I'm a computer science student at Columbia University primarily interested in sy
 - Software Engineer Intern @ WorkforceIQ (May 2025 - Aug 2025)
 
 ##  Connect with me:
-Feel free to reach out to me at misha.gupta@columbia.edu or connect with me here! [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mishasgupta)
+Feel free to reach out to me at misha.gupta@columbia.edu or connect with me! [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mishasgupta)
 
 ## 💻 Tech Stack:
 Languages: 
